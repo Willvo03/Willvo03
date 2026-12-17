@@ -114,11 +114,9 @@ Projetos planejados para desenvolvimento durante minha formação acadêmica:
 
 ---
 
-## 📚 Projeto Integrador — Gran Faculdade
+## 📚 Gran Faculdade
 
 **Curso:** Análise e Desenvolvimento de Sistemas.
-
-**Fase 1:** Criando o Portfólio e Garantindo a Empregabilidade.
 
 Este portfólio tem como finalidade apresentar minha trajetória acadêmica e profissional, documentar minha evolução na área de tecnologia e demonstrar a aplicação prática dos conhecimentos adquiridos durante a graduação.
 
