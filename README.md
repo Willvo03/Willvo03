@@ -30,7 +30,7 @@ Acredito no poder da educação e da tecnologia como instrumentos de transforma�
 
 | Formação | Instituição / Situação |
 |---|---|
-| Licenciatura em Educação Física | Concluída |
+| Licenciatura em Educação Física | UNIEURO — Concluída |
 | Análise e Desenvolvimento de Sistemas | Gran Faculdade — Em andamento |
 
 ---
